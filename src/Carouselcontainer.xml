@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="mendix.carouselcontainer.Carouselcontainer" pluginWidget="true"
+    needsEntityContext="true" offlineCapable="true"
+    supportedPlatform="Web"
+    xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>Carouselcontainer</name>
+    <description>A carousel container that supports dynamic slide content and multiple display options.</description>
+    <icon>
+        iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAACXBIWXMAAAlyAAAJcgErz99GAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAIABJREFUeJzt3XucXWV59vHrXnsmE5JAOFqkaKOIwNuKHyty8MiHBhCx0r5KrAZUVAggpgqJ5AC6S05AEpSgHBURMNBQa6koYrXFclJRq0VUlL6K0qoNByEHkpm91/3+kdIwk8wps2ff+1nP7/vXfmat4GXyzLOuvfbaa0kAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACoJosO0CrubrphxTQVXfuo6XtKtmHLhmavVDwubzyu3qmP26xZfcFRkRE/7apu7f7EFNUmTFGzt/s5m6ZKKvrtXBa7qii2/E42hviP1po1lcUu/X7WHGWw5jYvRrj/IEqtU+05qQfLXxSusvx9v5+5Spme2vq/ZQ3VfJ2au6+3q/l9Rfv4kfUu1br3UK/tIWm3hjd3kiQzm1xT8ZjcfqO75/3CZB4ctSWSLwB+wyUvkfmHJDtB8n23/HDgTv1e/1bSL+X+S0k/k+kBleUP9cjG/7B6vWxPaqTC5aYFn9hbE3pfoIb2ltmect+rLGwvlbanmU+Rl1MlmyS3Hsl3k7xny/g5B/mh5mTo2DsszzbjUq6nJD0j0ya5npRrs6SNcn/KTetV6rHCtFbSWrk/Jqv9VrXGr3X1gt9WZaFG63i9XujOnhc3rflyc3+Z3F7q8mkmmybX8/vvvL3X9qikW4tm8Qm7b/7DbQk9TpItAP6VVT16snGR5GfK1d1/4yCvhxz705J9S657VehftdO6e2xGvbe1qdGpfPGKP1Jv40CpOLA0HWimA1TqhZL2ldSzZaeBf2jAi6GL5+DbQscdXwDGkn2zpP+U2yPu/lAh+6lMP1XR+Kl95rxHhCz4K6/q1i6Pv7qUv97cX+2yIySfumXjwJ2HGG+7rU9ulxdTdz7Xbp+9ucWx2yLJAuBrVu2lvr4vSnrNlh8M3GGQ10OOt1lM1kn6huRfUdH39/buBY+PJTM6h9frk2QTXyfVDncvXyXZoZL2GteDaCcdUPuNK10AhhqvlfQdk+5X076lnTbdZVfXNwqV4MfWd2/2dv9FIR3v0nRJWz4yG8vcGWSby++pFbW/tLsWrB1r7nZLrgD4Z+sTNWHKP0t2xNYfDtxpkNdDjoecEA1J35B0k/rW32KzWChS44su3l+lv8Vlx0p6naSJbT2IdtIBtd842wIwcLxJ8rtM+pqs61a77iM/F5LiR9YnNmvdbyvc3+GyoyV1t3TuDLHNTffWdt7lqNTOBKRXAG5aeblKndH/hwN3GuG2fuMRT4inJH1eRXGlnXL2A8MnRhSvX7K7ir6/ctlJko4IPYh20gG135gCMMj4W+Z2o6y82a7n7F8n8+mLDiq9drrMT1ap3fpvHLjzgBctKgBbxnZZ7d6Fs0cQuWMkVQB89YoDJXtArq7+GwbuOMS4pYuJ3SMvL9L75txmxsVGncLry6aVRfFhk71f0qStGwbu2KoxBaCCBeBZm921pvBiid147kNCx/Dpi1/rrnNddryePZaN57wfft9mUSsOtrsW/HjI4B0ktQJwrWSndNxiYrpf0sfsfXNu3zY12sUXr3xB6c1lJr1dUldHHUQ76YDab0wBGOG46aY1RaM531ZzAWGkvumLppuKRSYd3tZ5P7J9P12797xTtwndoZIpAL5mTU2NX/9W0p7j8I+mliwmpnsln2Pvm3uf0DZer09U16Q57pqvtrzjHzimAGRQAJ71jLsuLiZtvpiLBtvLpy97RVPlx016w9YfDtxppONxKwBriz986fPtlhmjvTNHiHQKwM0rX65SP9gyGLhxiHH7F0KX7Capca6deu6jwrjyCy58uRfFzZIO7OiDaCcdUPuNKQA7OH7YrHiH3XDud4Vx5dMvnFpaeYHkH5Cr1n/jwJ1HOh63AqBC9jK7d+GPlIBi+F06he8TnWCETPJ3SrWf+DXLZ3u9ntDfcTrc3XzxRWd5UXxL0oHReZCdl7iX9/jMZee4PJk3UqlpTF/yztKaP5F8tjTg4N+hmqYXRGcYqXQOTk3bKzrCKE2R7FLtM+Vev+bjB0WHqRJfs6ZWLl1+tcsukzQxOg+yNcFNK8qTLrzBT6xPiA5TJX7cov3KY5Z+w0yflwbcna/TlUrmWJVOAUgr63MdJm9+369e8dfuvFMYK1+1qsd//sjNJr0/OgsgSeaa6d09t/vM+i7D743hNI5Z+hdls7jf5UdFZ9khls6xKpmgiZso6RO6euWtfvmy3YbdG9vlq1b1+PpNt0n+tugsQD+mo1w9X/XT6pOG3xnb40fWJzaPWfIpk39REutkG1AA2sn056pN+IFfeckh0VFS4/V6Ua575nq5pkdnAQZxhG/oWeNH1ruG3xXP5W9cNq3Z032npDOjs+SEAtB2/kKZf9OvXH5CdJKUlBMmfcJkM6JzAMM4vtxn4pXRIVLSOGbJcaWXPzTpsOgsuaEAhPBJMvuCX7XitOgkKfClF73NpA9G5wBGwuTv85lL3x2dIwWNYxbPNNOtevZhPWgrCkCcmqQr/Yrl9eggncyXLXuxyz4dnQMYDXf7lL9jKV9PHULzuCUfNLPrpQGPc0fbUABimcw+5lesvJT7BWzL3c29dp2kqdFZgFGa7KbP8Xu9LZdb842Ll8m1ShyDQvGX3wnMZ+v5U65jsRhg6YqZ2vLoXiBBdqh+3vOe6BSdxOVWvnHplZLNi84CCkDncJ2svadcFh2jU/hFF+3s5hdF5wDGwl3L/MQLOYP1P8pjly6TxLVPHYIC0FnO9MtXLIgO0RHc/lpSKrd/BgbzvLLbPxwdohM037jkwzKdG50DW1EAOo1psV++Iuu73Hm9PtFdH4jOAbSCuX/QT6xPic4RqfGmJe+UaUV0DvRHAeg8JtOVWd8noGen90raOzoG0Bq2u2oT3hudIkrjuCXHmes6cbzpOPyDdKaaSvu8X7784OggEVzGd/5RKW52Vo5PDfQ3L9rfpJvFV/06EgWgU5kmy+xW/+TSPaKjtJMvXX6YeLwvqmd/zbw4qzvd+XGrespmcbO4yU/HogB0tmkqJlyb01MES/nJ0RmA8VCWZVZzu7R1l0j60+gcGBwFoPO9RVdecnp0iHbwNWtqZnp7dA5gPJg0w09cU4vO0Q6N4xefKB7s0/EoAClwrfBPffyg6Bjj7uFHDpW0Z3QMYJzsqa6HD40OMd78uEX7mds10TkwPApAEnySrHl11T8KKK08NjoDMJ5Ks8rPcbfa1eL23UmgAKTjtbpi5buiQ4wnk70xOgMwnqxUpQtA47jFM11+VHQOjAwFIC0X++XLdosOMR68Xp8i6ZDoHMC4Mr2qqjcF8ukXTjWz5dE5MHIUgLQ8T969ODrEuOiZfIi2PCIZqLKauia8MjrEeCgnlhdIen50DowcBSA9p/sVl1TwQqIyq+9II2OlVe731990wcvkzlX/iaEApKdQWa6MDtFqbvaq6AxAO7hVrwA0VbtMUld0DowOBSBNr/VPXXxMdIjWspdHJwDawys11/vetORoM70hOgdGjwKQrOKC6ASt4qtW9Uj+ougcQJu82I9b1RMdolXM9DfRGbBjKADpOswvXz49OkRLrNu8v7gAEPmoadeNL4kO0Qp9b17yZyYdEZ0DO4YCkDLXOdERWqLw6t/lEHguLysx52uqyBqUKQpA0uxYv2L5n0SnGDPTftERgLYy2z86wlj58YsOchc370oYBSBtpkYxKzrEWJWmP4rOALRT6f6C6AxjVRbFGZIqfXvyqqMApM78ZL+qPik6xlhYBRZDYDRMlvSc9yPrE+WaGZ0DY0MBSN9U9e78f6NDjImnvRgCOyDpOd+c0vVWSbtH58DYUACqwMp3REcYE0t7MQR2wL7RAcaikN4ZnQFjRwGoBDvaP7l0j+gUO2LLPQBUyQccAUPY3U+7qjs6xI7w45ft5rJqfAU5cxSAauiWuk6IDrFDnnkmyeICjJHpyaeSnPtNlX8paUJ0DowdBaAq3I6PjrBDvGuv6AhAiAllknO/ML05OgNagwJQFabpflWCpxQ9zUUQGLO+5p7REUbLX3lVt5sdFZ0DrUEBqI5d1LcuvVtyGlcSI1NWJFcAtM/jr5ZranQMtAYFoFpeHx1g1NynREcAQlg5OTrCaJXiqX9VQgGoFH9NdIJRMyW3CAItktzcN1d6awwGRQGoliO8Xk/t3zS5RRBojSKps19erxduOiw6B1ontYMFhjZVe+3y4ugQo1FSAJCp0jytW3h/Z8JL+Py/WigAVePNl0VHGCUKAPJUWlJzv1no4OgMaC0KQOVYYgXA0noXBLRMWhfAWuHpP3oc/VAAKqd8aXSCUeFbAMiVKa3yW9oB0RHQWhSAyrEXRScYDeNbAMiUJfbxl5tNi86A1qIAVI1rWnSE0eEjAGTK0yoAJp8WnQGtRQGonr29Xu+KDjFinAFArkzJfPzlR9a7JP1BdA60FgWgegr9weR0bq/r2ik6AhAknbm/2+TdJVl0DLQWBaCKyjKhx4x6eg8wAlojnTN1ZV96zy3AsCgAVdTo2i06wshZLToBEMISKgCuhNYUjBQFoJIaPdEJRiGdRRBoqXTKb8MtpTUFI0QBqKKiNiE6wigkswgCLeWezNw3lRSACqIAVFJKbT2dd0FAi6Vz9suMa3UqiAJQSZ7Qv6unswgCrZVO+XWOFVXEPyqiUQCQq3QKACqJAoBoLILIFeUXoSgAiMYiiFxRfhGKAoBoFADkirmPUBQARONdEHLF3EcoCgCisQgiV5wBQCgKAKIxB5ErHq6DUCy+ABCDAoBQFABEYxEEgAAUAACIQflFKAoAorEIAkAACgAAxKD8IhQFANFYBAEgAAUAAGJQfhGKAgAAQIYoAIjGuyDkirmPUBQAAAAyRAFANN4FIVfMfYSiAAAAkCEKAADE4AwAQlEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAgAxRAAAAyBAFAACADFEAAADIEAUAAIAMUQAAAMgQBQAAYnh0AOSNAgAAMSgACEUBQDQWQQAIQAEAgBiUX4SiACAaiyAABKAAAEAMyi9CUQAAAMgQBQDReBeEXDH3EYoCAAAxKAAIRQFANBZBAAhAAQCAGJRfhKIAIBqLIAAEoAAAQAzKL0JRABCtjA4ABKEAIBQFANGa0QGAEKZGdATkjQKAaBQA5MkpAIhFAUA0FkFkyim/CEUBQDQWQWTKKL8IRQFANBZB5Iq5j1AUAETjDAByxdxHKApAJVk6X63jQijkK50CYHxdt4ooAJXkm6MTjJhxIRSylU75de+LjoDWowBUUkIFQEYBQJ4Sug+Au3qjM6D1KABVZEqoAIh3FshTmc5HAF2FbYrOgNajAFRRo3wiOsKI8dkicpXQGQCZnoyOgNajAFRR0UynADhnAJCtdAqA++PREdB6FIDqKfVEbzpt3bQxOgIQJJ25v/eeT4iHF1UOBaB6fmf1ekrvLNJZBIFWcm2IjjBSdvWsPklro3OgtSgAVWP6RXSEUUpmEQRaqkhr7ruSW1swDApA5XhSv6Qu4wwAsuTS+ugMo2HSL6MzoLUoAJVT/Cw6waiYJ7UIAi3jCV0DIEnytNYWDIsCUDn+QHSCUXHOACBXaZVftyKttQXDogBUTen/Hh1hVBK6EApopUJFUnO/pkZaawuGRQGolqf0xMakrgEoErsQCmgZ97Tmfs8BD0taFx0DrUMBqJb7rF5P7c56aS2CQKskVn7tlhlNk74dnQOtQwGoFLsnOsEOSGoRBFonsTMAklye4hqDQVAAquVfowOMmnNKEbmypC4ClKTSivTWGAyKAlAdT6t75/uiQ4yaFdxjHHlqpndnva6Jm+9WYvcvwOAoAFXh+rrNmpXeg3Vcj0VHAEJYegXAbqn3muxfonOgNSgA1fGV6AA7pGEUAOSp7E1y7rvrtugMaA0KQDX0yfr+ITrEDmk8vVY8ZQz5aeiWj6Xz1M7nKIruv1dKjzLGoCgAleDfsLMWJPlZutXrvZKeis4BtNlakyVZfO1Lcx4zFx8DVAAFoBJsdXSCMfp1dACgvTzpOV8WSn3NgSgAVfCUutd/ITrEmBgFALkpfhWdYCxq6lsj6ffROTA2FID03Wiz6kk/UMelpBdDYLTc0p7z9qX6Rrn+NjoHxoYCkDaXF1dFhxirwjkDgLwU7o9GZxirwmpXRGfA2FAAkuZ32AfPTv8Rna7/iI4AtJf9LDrBWNlt835osq9H58COowCkrNDy6Agt0WU/iY4AtFXhlZjzTbeV0Rmw4ygA6fq2nTH3n6NDtMSGDT+TlNpTDIEdtUl9+z0SHaIVur4y7w5J34/OgR1DAUhW+dHoBK1i9fomSb+MzgG0yUN2y4xmdIhWMJm7VJm1KDcUgDTdbR/4yNeiQ7TYD6MDAO3gVq253vXlhV9207eic2D0KADpKeU+JzpEq5n5/dEZgHYopG9HZ2i1mhWzxcd4yaEApOdKO2tu5RYQlUX1/j8B22PVKwD2pfn3S/p0dA6MDgUgLf8t6zsvOsS42NzzXfEOAtW3SX2b0//q7nYUjb75Eo/3TgkFIC0fsTPnJ/kEseFYffbTkv4tOgcwzu62W+q90SHGg91Rf8LN5kXnwMhRANJxt8445/roEOPJ5V+NzgCMJ5MqPcdrX55/rUvfjM6BkaEApGG91Hy/WZqPDx2pwu2O6AzAuCrLSs9xk3nN7UxJz0RnwfAoAEmwM+zMcx+KTjHuejfeJ6mSH3EAkh6xv134o+gQ481uX/BjSXOjc2B4FICOZ5+xM8+5MTpFO1i93nDXmugcwHhwaXV0hnYpvrLgcpPfFp0DQ6MAdDLTg6qtmx0do50K6YboDMB4KMoymwJgMjervUviQV+djALQqVwb1KydaLPqG6OjtNX8uffydEBU0PdyOP3/XPbl+U8WZe2tkvJawxJCAehMTRU+0z7w4Uo8MWw0zMyt0GXROYBWMrNV0Rki2B3zfujuJ0mqxLMPqoYC0HlcrtPt9Lm3RgcJs2njNeKGIqiOR9W36eboEFG6vnreFyWdGZ0D26IAdBw7386ck/UtNa1e3+iuy6NzAK1gZiuqevOfkardvvBq8dTAjkMB6CTuV9gZ5yyJjtEJit6JKyX/TXQOYIz+nyZsuio6RCeo3b5wkUyXRufAVhSATuG2Wr/bcFZ0jE5h9dlPm4rzo3MAY2GmOXZdfVN0jk5RHNZ3tmQ3RefAFhSAzvAp/W7dyVav8zCc5+rd8FlJ34mOAeygr9nn538xOkQnsXq9LA7vPUmuK6KzgALQAewiO33OWRz8t2X1emnWnClpXXQWYJSeNDVPiw7RiaxeL2t3LDxTJh4cFIwCEKcp2el2+jn8EgzB5s9/2FxZ3QwJyXOTnWKrz3skOkgnq92+8CKXvVdSIzpLrigAIWyjpLfZrHO4OGgEbOFHrnPTtdE5gJFw0wpbPS/fr/GOQtcdCz7r8r+S8/CgCBSA9vupivIImzXnH6KDpKTYb9ppkvg7Q0dz85uL/TdzVm8Uuu447wtFWb5SUlZ3SuwEFIB2Mn1OO/khdurcf4+OkhqbMaNpfRtnSrovOguwXe7/VGzufTfX84yeff38nxSb+46QlMWDzzoFBaA9npH0ITt1znvsXXM3RIdJldXrG22CHS3XV6OzAAPcan0TT8j9hj9jYXfW19e+tvBkN71bEutkG6RUAFJt1d9WqUPstDncAKMFbO7cDdbYeIKb+C4xOoJLV1rvfm+1W87mc+wW6Lpj4fWFdLin+hVgT+dY1RUdYMSK8nF5Sn1FT8r1N9r1hZ+0GTN4EEYLWb3e6+4ztXj5t910saQJ0ZmQpU0mm1d8fh7lvsXsawt/5PLDm9OXnmymlZL2jM40YoXWRkcYqXSOqGXXf0ZHGCGX7DMq9VI7bc6lHPzHh5m5nf+RS60sXiueOY52cz1oNTvEbuTgP15M5l1fX3h90WX/R/LPSvLoTCNRs+Z/RWcYqXQKwPpJD0p6MjrGkEz3q/DX2KnnvN9mzeFpdm1gH51zvzU2HuzSBRJfJcK4W2fSPOvd/Kf2uXkPRofJgd2+YG3tn857byF7nVvHfyzwhLrKZOaFRQcYDV+98gZJJ23TA0czHnSbj/6/tXX8A5l9TO89+0tmlkRLrSKvL5tW1oplJjtRUm1M82RU4xHMnbZlGe14TPO+PePOyN7n0g1FX3G+3XxuMu/wqqjv6GXHWFkuNNPr2zrvR7Kv+fW1e85/93Zid6S0CsDNK1+uUt+XDzhzEbaY+DfVLFbo1LO/zIG/c/iii/crTXOs1HskTdy6YeCOrRpTACpcADa42zWF6eN2/bxfCR3D/2zp61y+0KVjt/5w4E6DjcelADQLL19h9330gcFTd5akCoAk+eoV18rtlP4/HLjTCLf1G494QmyQtEaFrrBT5tw/fGJE8aVL91Cj9naXnSTpCArA9sYUgO2MS0l3mXSjis1/Z9fVfy90LD968SFlaR+QNEOuSf03Dtx5wIvWFoBraveel9TzH9IrANcvn6xacZekV2z94cCdBnk95HjICVHKdLfcVmtC90120uynR5sbsXzRxfup1Ftcdqzkb5A0kQLwnBcdk2c74/Zk3yDpTnN9VbJ/5N1+enz6hVPLsvEOl73TpNdIKtpXAOx7xaa+19v36htHmztScgVAkvymi/ZR2XWbni0B41MANkm6S+63ycu/s/fxuV9V+CWX7KR1fa+VisPd/VBJh0p6HgWgE/JsZzw+2X8j6Tsm+47K5n2auvO9dtnszUIl+FGL/7A0e5s1dbybXi+pZ8uG/91D/ccafjzoNvteUejP7a6Fvxlb6vZLsgBI/3sm4FJJp2ioawJGvhBuluy7Kv0emX1TvevutFlptTnsOF+88gXqbRyoojiodD/ITAeo1Asl7attFo9n/9CAFxSA8RnvePZNkn4t2a9c/lDh+olMP5WKH9u1FPpc+DHLJzf7eo806Q3uerVJh0g+zO/0dsbbbitl+kzxTONDqb3zf1ayBeBZvnr5wSprcyQ/XtLuW344cKd+rzdI+oXcfyGzhyT7kZr2gNbXHrTZvAPAtrx+8d6S76uyeL7c95D7XqXZ81RqTys0WV7uJtlEue0k+VS5Jso0Wa6d9ezNtjrpgNpv3PEFoE+u9TJbL/dNkp6W+0bJNsn89+62XvLHCul3KvW4av6YGv5fakx41G6Y+98CBvDjVvVo87o/bpY62FT+ibkd4NKLJE2Ta3L/nbf7+gnJbyuaviKlC/62J/kC8Cz/l3qXHt35j6VyX1mxm0ptOZib/15m62TNx9XbvdZO+TAX9KBtvF7v0qaenVUWk1WUW+9YWHRNUtno6bdzszZFNeuWNPwT0r1ZU1HssvXPjjJYc5sXI9x/O0xPaeCtugfLX1ivSu9/n3cvN8uKre+g+opedZcb9Nh+T9st3EgL7eNH1ndVWdtLhe3RcNvZmr6rJMmsR9KTNW8+qq7yQbuzPtxvKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADhDZdOAAAAgklEQVQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABDo/wPGGJ724OXlywAAAABJRU5ErkJggg==
+    </icon>
+    <properties>
+        <!-- Carousel Options -->
+        <propertyGroup caption="Slide Configuration">
+
+            <property key="arrows" type="boolean" defaultValue="true">
+                <caption>Show arrows</caption>
+                <description>Enable or disable left/right navigation arrows.</description>
+            </property>
+
+            <property key="dots" type="boolean" defaultValue="true">
+                <caption>Show dots</caption>
+                <description>Display slide indicators (dots) below the carousel.</description>
+            </property>
+
+            <property key="autoplay" type="boolean" defaultValue="false">
+                <caption>Autoplay</caption>
+                <description>Automatically move to the next slide at a fixed interval.</description>
+            </property>
+
+            <property key="autoplaySpeed" type="integer" defaultValue="3000">
+                <caption>Autoplay speed (ms)</caption>
+                <description>Delay between slides when autoplay is enabled.</description>
+            </property>
+
+            <property key="infinite" type="boolean" defaultValue="true">
+                <caption>Infinite loop</caption>
+                <description>Restart carousel from the first slide after reaching the end.</description>
+            </property>
+
+            <property key="fade" type="boolean" defaultValue="false">
+                <caption>Fade animation</caption>
+                <description>Use fade-out animation instead of slide transition.</description>
+            </property>
+
+            <property key="animationDuration" type="integer" defaultValue="400">
+                <caption>Animation duration (ms)</caption>
+                <description>Transition duration between slides.</description>
+            </property>
+
+            <property key="draggable" type="boolean" defaultValue="true">
+                <caption>Draggable</caption>
+                <description>Allow mouse/touch swipe to navigate slides.</description>
+            </property>
+
+            <!-- Slide Items (Dynamic Slide List) -->
+            <property key="slideList" type="object" isList="true">
+                <caption>Slide list</caption>
+                <description>Define each slide with caption and content.</description>
+                <properties>
+                    <propertyGroup caption="Slide configuration">
+                        <property key="caption" type="textTemplate">
+                            <caption>Caption</caption>
+                            <description>Text displayed as slide caption.</description>
+                        </property>
+
+                        <property key="content" type="widgets">
+                            <caption>Slide Content</caption>
+                            <description>Widgets displayed inside this slide.</description>
+                        </property>
+                    </propertyGroup>
+                </properties>
+            </property>
+
+        </propertyGroup>
+    </properties>
+</widget>
